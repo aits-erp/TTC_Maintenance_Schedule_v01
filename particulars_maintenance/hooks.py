@@ -5,6 +5,22 @@ app_description = "maintenance schedule table"
 app_email = "nikhil@gmail.com"
 app_license = "mit"
 
+doctype_js = {
+    "Maintenance Schedule": "public/js/maintenance_schedule.js"
+}
+
+fixtures = [
+    {
+        "dt": "Custom Field",
+        "filters": [
+            ["dt", "in", [
+                "Maintenance Schedule Detail","Maintenance Schedule"
+            ]]
+        ]
+    }
+]
+
+# ------------------
 # Apps
 # ------------------
 

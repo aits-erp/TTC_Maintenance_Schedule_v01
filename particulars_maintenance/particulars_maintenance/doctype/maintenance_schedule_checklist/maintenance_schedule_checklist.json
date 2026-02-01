@@ -1,0 +1,75 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-01-28 10:39:12.019806",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "parent1",
+  "parenttype1",
+  "parentfield1",
+  "schedule_detail_row_id",
+  "particulars",
+  "checklist"
+ ],
+ "fields": [
+  {
+   "fieldname": "parent1",
+   "fieldtype": "Link",
+   "label": "Parent",
+   "options": "Maintenance Schedule"
+  },
+  {
+   "fieldname": "parenttype1",
+   "fieldtype": "Data",
+   "label": "ParentType"
+  },
+  {
+   "fieldname": "parentfield1",
+   "fieldtype": "Data",
+   "label": "ParentField"
+  },
+  {
+   "fieldname": "schedule_detail_row_id",
+   "fieldtype": "Data",
+   "label": "Schedule Detail Row ID"
+  },
+  {
+   "fieldname": "particulars",
+   "fieldtype": "Data",
+   "label": "Particulars"
+  },
+  {
+   "fieldname": "checklist",
+   "fieldtype": "Data",
+   "label": "Checklist"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-28 14:46:43.634941",
+ "modified_by": "Administrator",
+ "module": "Particulars Maintenance",
+ "name": "Maintenance Schedule Checklist",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
